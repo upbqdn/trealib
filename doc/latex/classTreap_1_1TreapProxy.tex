@@ -1,0 +1,79 @@
+\hypertarget{classTreap_1_1TreapProxy}{}\section{Treap$<$ Key, Val, Cmp $>$\+:\+:Treap\+Proxy Class Reference}
+\label{classTreap_1_1TreapProxy}\index{Treap$<$ Key, Val, Cmp $>$\+::\+Treap\+Proxy@{Treap$<$ Key, Val, Cmp $>$\+::\+Treap\+Proxy}}
+
+
+Proxy class for the overloaded operator\mbox{[}\mbox{]}.  
+
+
+
+
+{\ttfamily \#include $<$Treap.\+hpp$>$}
+
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classTreap_1_1TreapProxy_a958c7c205a9fcd6853a6c555d316f62b}{operator const Item $\ast$}} () const
+\begin{DoxyCompactList}\small\item\em Casting operator (getter). \end{DoxyCompactList}\item 
+const \mbox{\hyperlink{classTreap_a9c412706b67b278f58833ef254985c06}{Item}} $\ast$ \mbox{\hyperlink{classTreap_1_1TreapProxy_a19f23b60aeb0dc5bf76764ed42e109df}{operator=}} (const Val \&t\+\_\+v)
+\begin{DoxyCompactList}\small\item\em Assignment operator (setter). \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+\subsubsection*{template$<$typename Key, typename Val, typename Cmp = std\+::less$<$\+Key$>$$>$\newline
+class Treap$<$ Key, Val, Cmp $>$\+::\+Treap\+Proxy}
+
+Proxy class for the overloaded operator\mbox{[}\mbox{]}. 
+
+This class is used as a proxy for the original \mbox{\hyperlink{classTreap}{Treap}} class in order to utilize the operator\mbox{[}\mbox{]} both as a getter and setter. 
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classTreap_1_1TreapProxy_a958c7c205a9fcd6853a6c555d316f62b}\label{classTreap_1_1TreapProxy_a958c7c205a9fcd6853a6c555d316f62b}} 
+\index{Treap\+::\+Treap\+Proxy@{Treap\+::\+Treap\+Proxy}!operator const Item $\ast$@{operator const Item $\ast$}}
+\index{operator const Item $\ast$@{operator const Item $\ast$}!Treap\+::\+Treap\+Proxy@{Treap\+::\+Treap\+Proxy}}
+\subsubsection{\texorpdfstring{operator const Item $\ast$()}{operator const Item *()}}
+{\footnotesize\ttfamily template$<$typename Key, typename Val, typename Cmp = std\+::less$<$\+Key$>$$>$ \\
+\mbox{\hyperlink{classTreap}{Treap}}$<$ Key, Val, Cmp $>$\+::Treap\+Proxy\+::operator const \mbox{\hyperlink{classTreap_a9c412706b67b278f58833ef254985c06}{Item}} $\ast$ (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Casting operator (getter). 
+
+This operator is used as a getter for the original \mbox{\hyperlink{classTreap}{Treap}} class. \begin{DoxyReturn}{Returns}
+A pointer to an Item with the corresponding key, nullptr if there was no such Item. 
+\end{DoxyReturn}
+\begin{DoxySeeAlso}{See also}
+\mbox{\hyperlink{classTreap_a6785715273eb84ba405f8e65629c380b}{search()}} 
+\end{DoxySeeAlso}
+\begin{DoxyParagraph}{Complexity}
+average\+: $ O(\log n) $, worst case\+: $ O(n) $ 
+\end{DoxyParagraph}
+\mbox{\Hypertarget{classTreap_1_1TreapProxy_a19f23b60aeb0dc5bf76764ed42e109df}\label{classTreap_1_1TreapProxy_a19f23b60aeb0dc5bf76764ed42e109df}} 
+\index{Treap\+::\+Treap\+Proxy@{Treap\+::\+Treap\+Proxy}!operator=@{operator=}}
+\index{operator=@{operator=}!Treap\+::\+Treap\+Proxy@{Treap\+::\+Treap\+Proxy}}
+\subsubsection{\texorpdfstring{operator=()}{operator=()}}
+{\footnotesize\ttfamily template$<$typename Key, typename Val, typename Cmp = std\+::less$<$\+Key$>$$>$ \\
+const \mbox{\hyperlink{classTreap_a9c412706b67b278f58833ef254985c06}{Item}}$\ast$ \mbox{\hyperlink{classTreap}{Treap}}$<$ Key, Val, Cmp $>$\+::Treap\+Proxy\+::operator= (\begin{DoxyParamCaption}\item[{const Val \&}]{t\+\_\+v }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Assignment operator (setter). 
+
+This operator is used as a setter for the original \mbox{\hyperlink{classTreap}{Treap}} class. 
+\begin{DoxyParams}{Parameters}
+{\em t\+\_\+v} & Value to be stored in the Item. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Pointer to the newly inserted Item or to an already existing updated Item. 
+\end{DoxyReturn}
+\begin{DoxySeeAlso}{See also}
+\mbox{\hyperlink{classTreap_a982f1b1df8778e196190996080c219b0}{insert()}} 
+\end{DoxySeeAlso}
+\begin{DoxyParagraph}{Complexity}
+average\+: $ O(\log n) $, worst case\+: $ O(n) $ 
+\end{DoxyParagraph}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+/home/marek/projects/treap/incluce/Treap.\+hpp\end{DoxyCompactItemize}

@@ -1,0 +1,4 @@
+\form#0:$ O(\log n) $
+\form#1:$ O(n) $
+\form#2:$ O(n \log n) $
+\form#3:$ O(n^2) $

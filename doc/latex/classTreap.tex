@@ -1,0 +1,371 @@
+\hypertarget{classTreap}{}\section{Treap$<$ Key, Val, Cmp $>$ Class Template Reference}
+\label{classTreap}\index{Treap$<$ Key, Val, Cmp $>$@{Treap$<$ Key, Val, Cmp $>$}}
+
+
+Associative container.  
+
+
+
+
+{\ttfamily \#include $<$Treap.\+hpp$>$}
+
+\subsection*{Classes}
+\begin{DoxyCompactItemize}
+\item 
+class \mbox{\hyperlink{classTreap_1_1TreapProxy}{Treap\+Proxy}}
+\begin{DoxyCompactList}\small\item\em Proxy class for the overloaded operator\mbox{[}\mbox{]}. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\subsection*{Public Types}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classTreap_a9c412706b67b278f58833ef254985c06}\label{classTreap_a9c412706b67b278f58833ef254985c06}} 
+typedef std\+::pair$<$ Key, Val $>$ \mbox{\hyperlink{classTreap_a9c412706b67b278f58833ef254985c06}{Item}}
+\begin{DoxyCompactList}\small\item\em Elements of this type are stored in the \mbox{\hyperlink{classTreap}{Treap}}. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classTreap_ae938a96e23626bb9823f4115b0ab68b4}\label{classTreap_ae938a96e23626bb9823f4115b0ab68b4}} 
+using \mbox{\hyperlink{classTreap_ae938a96e23626bb9823f4115b0ab68b4}{iterator}} = \mbox{\hyperlink{classimpl_1_1Iterator}{impl\+::\+Iterator}}$<$ \mbox{\hyperlink{classTreap_a9c412706b67b278f58833ef254985c06}{Item}}, \mbox{\hyperlink{classTreap}{Treap}}$<$ Key, Val, Cmp $>$ $>$
+\begin{DoxyCompactList}\small\item\em Iterator for the \mbox{\hyperlink{classTreap}{Treap}} class. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classTreap_ae938a96e23626bb9823f4115b0ab68b4}{iterator}} \mbox{\hyperlink{classTreap_abf0393773f8c3719ff2fa4a18d790e58}{begin}} ()
+\begin{DoxyCompactList}\small\item\em Iterator referring to the first element in the \mbox{\hyperlink{classTreap}{Treap}}. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classTreap_ae938a96e23626bb9823f4115b0ab68b4}{iterator}} \mbox{\hyperlink{classTreap_a712c0ef1b7e8f814663a74cc11360580}{end}} ()
+\begin{DoxyCompactList}\small\item\em Iterator referring to the past-\/the-\/end element in the \mbox{\hyperlink{classTreap}{Treap}}. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classTreap_aa4ba17256a003d8a2e7c75d083fa7d48}{Treap}} ()
+\begin{DoxyCompactList}\small\item\em Constructs a \mbox{\hyperlink{classTreap}{Treap}} object. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classTreap_affd12492e4e46a3579368ece3735e56c}{Treap}} (std\+::initializer\+\_\+list$<$ \mbox{\hyperlink{classTreap_a9c412706b67b278f58833ef254985c06}{Item}} $>$ t\+\_\+il)
+\begin{DoxyCompactList}\small\item\em Constructs a \mbox{\hyperlink{classTreap}{Treap}} object with initial elements. \end{DoxyCompactList}\item 
+const \mbox{\hyperlink{classTreap_a9c412706b67b278f58833ef254985c06}{Item}} $\ast$ \mbox{\hyperlink{classTreap_a982f1b1df8778e196190996080c219b0}{insert}} (const \mbox{\hyperlink{classTreap_a9c412706b67b278f58833ef254985c06}{Item}} \&t\+\_\+i)
+\begin{DoxyCompactList}\small\item\em Inserts or updates an Item in the \mbox{\hyperlink{classTreap}{Treap}}. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classTreap_a3f259a359ddb98039f32d88853e0e987}{erase}} (const Key \&t\+\_\+k)
+\begin{DoxyCompactList}\small\item\em Deletes an Item from the \mbox{\hyperlink{classTreap}{Treap}}. \end{DoxyCompactList}\item 
+const \mbox{\hyperlink{classTreap_a9c412706b67b278f58833ef254985c06}{Item}} $\ast$ \mbox{\hyperlink{classTreap_a6785715273eb84ba405f8e65629c380b}{search}} (const Key \&t\+\_\+k) const
+\begin{DoxyCompactList}\small\item\em Search for an Item in the \mbox{\hyperlink{classTreap}{Treap}}. \end{DoxyCompactList}\item 
+const \mbox{\hyperlink{classTreap_a9c412706b67b278f58833ef254985c06}{Item}} $\ast$ \mbox{\hyperlink{classTreap_aca3502482a1ce6638e0725fb22ef9888}{min}} () const
+\begin{DoxyCompactList}\small\item\em Get minimal Item. \end{DoxyCompactList}\item 
+const \mbox{\hyperlink{classTreap_a9c412706b67b278f58833ef254985c06}{Item}} $\ast$ \mbox{\hyperlink{classTreap_abff4c03edcbe1cd385827d9acfe70a2a}{max}} () const
+\begin{DoxyCompactList}\small\item\em Get maximal Item. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classTreap_a9a65782cf4cdf6d3bb210a484fc3f937}{clear}} ()
+\begin{DoxyCompactList}\small\item\em Deletes all the Items in the \mbox{\hyperlink{classTreap}{Treap}}. \end{DoxyCompactList}\item 
+unsigned \mbox{\hyperlink{classTreap_ae1589d9ae3bc35d075bf65d0712d2c25}{size}} () const
+\begin{DoxyCompactList}\small\item\em Get the number of Items in the \mbox{\hyperlink{classTreap}{Treap}}. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classTreap_a9a8e0b3edda6e6c12e675e52ceb10035}{empty}} () const
+\begin{DoxyCompactList}\small\item\em Test whether the \mbox{\hyperlink{classTreap}{Treap}} is empty. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classTreap_aaa462a5932b321fe84bb072a80c5ba71}{$\sim$\+Treap}} ()
+\begin{DoxyCompactList}\small\item\em Destructs the \mbox{\hyperlink{classTreap}{Treap}}. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classTreap_1_1TreapProxy}{Treap\+Proxy}} \mbox{\hyperlink{classTreap_a440124287099674deb62e10e20da9c47}{operator\mbox{[}$\,$\mbox{]}}} (const Key \&t\+\_\+k)
+\begin{DoxyCompactList}\small\item\em This operator can be used both as a getter and setter. \end{DoxyCompactList}\item 
+const \mbox{\hyperlink{classTreap_a9c412706b67b278f58833ef254985c06}{Item}} $\ast$ \mbox{\hyperlink{classTreap_a1806740ae0f8967f40ea1aae0ce23a96}{operator\mbox{[}$\,$\mbox{]}}} (Key t\+\_\+k) const
+\begin{DoxyCompactList}\small\item\em A getter for the \mbox{\hyperlink{classTreap}{Treap}}. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\subsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classTreap_a4925a87e7fe60a01c7e2a2d0724ea545}\label{classTreap_a4925a87e7fe60a01c7e2a2d0724ea545}} 
+friend \mbox{\hyperlink{classTreap_a4925a87e7fe60a01c7e2a2d0724ea545}{iterator}}
+\begin{DoxyCompactList}\small\item\em Iterator for the \mbox{\hyperlink{classTreap}{Treap}} class. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+\subsubsection*{template$<$typename Key, typename Val, typename Cmp = std\+::less$<$\+Key$>$$>$\newline
+class Treap$<$ Key, Val, Cmp $>$}
+
+Associative container. 
+
+Treaps are associative containers that store elements formed by a combination of a key value and a mapped value, following a specific order. Treaps combine trees and heaps. 
+\begin{DoxyTemplParams}{Template Parameters}
+{\em Key} & Type of the keys. Each element in a \mbox{\hyperlink{classTreap}{Treap}} is uniquely identified by its key value. \\
+\hline
+{\em Val} & Type of the mapped value. \\
+\hline
+{\em Cmp} & The \mbox{\hyperlink{classTreap}{Treap}} object uses this expression to determine both the order the elements follow in the container and whether two element keys are equivalent (by comparing them reflexively\+: they are equivalent if !comp(a,b) \&\& !comp(b,a)). No two elements in a \mbox{\hyperlink{classTreap}{Treap}} can have equivalent keys. This defaults to less$<$\+T$>$, which returns the same as applying the less-\/than operator (a$<$b). \\
+\hline
+\end{DoxyTemplParams}
+
+
+\subsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classTreap_aa4ba17256a003d8a2e7c75d083fa7d48}\label{classTreap_aa4ba17256a003d8a2e7c75d083fa7d48}} 
+\index{Treap@{Treap}!Treap@{Treap}}
+\index{Treap@{Treap}!Treap@{Treap}}
+\subsubsection{\texorpdfstring{Treap()}{Treap()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily template$<$typename Key, typename Val, typename Cmp = std\+::less$<$\+Key$>$$>$ \\
+\mbox{\hyperlink{classTreap}{Treap}}$<$ Key, Val, Cmp $>$\+::\mbox{\hyperlink{classTreap}{Treap}} (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Constructs a \mbox{\hyperlink{classTreap}{Treap}} object. 
+
+\begin{DoxyParagraph}{Complexity}
+constant 
+\end{DoxyParagraph}
+\mbox{\Hypertarget{classTreap_affd12492e4e46a3579368ece3735e56c}\label{classTreap_affd12492e4e46a3579368ece3735e56c}} 
+\index{Treap@{Treap}!Treap@{Treap}}
+\index{Treap@{Treap}!Treap@{Treap}}
+\subsubsection{\texorpdfstring{Treap()}{Treap()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily template$<$typename Key, typename Val, typename Cmp = std\+::less$<$\+Key$>$$>$ \\
+\mbox{\hyperlink{classTreap}{Treap}}$<$ Key, Val, Cmp $>$\+::\mbox{\hyperlink{classTreap}{Treap}} (\begin{DoxyParamCaption}\item[{std\+::initializer\+\_\+list$<$ \mbox{\hyperlink{classTreap_a9c412706b67b278f58833ef254985c06}{Item}} $>$}]{t\+\_\+il }\end{DoxyParamCaption})}
+
+
+
+Constructs a \mbox{\hyperlink{classTreap}{Treap}} object with initial elements. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em t\+\_\+il} & List of elements initializing the contents of the \mbox{\hyperlink{classTreap}{Treap}}. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyParagraph}{Complexity}
+average\+: $ O(n \log n) $, worst case\+: $ O(n^2) $ 
+\end{DoxyParagraph}
+\mbox{\Hypertarget{classTreap_aaa462a5932b321fe84bb072a80c5ba71}\label{classTreap_aaa462a5932b321fe84bb072a80c5ba71}} 
+\index{Treap@{Treap}!````~Treap@{$\sim$\+Treap}}
+\index{````~Treap@{$\sim$\+Treap}!Treap@{Treap}}
+\subsubsection{\texorpdfstring{$\sim$\+Treap()}{~Treap()}}
+{\footnotesize\ttfamily template$<$typename Key, typename Val, typename Cmp = std\+::less$<$\+Key$>$$>$ \\
+\mbox{\hyperlink{classTreap}{Treap}}$<$ Key, Val, Cmp $>$\+::$\sim$\mbox{\hyperlink{classTreap}{Treap}} (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Destructs the \mbox{\hyperlink{classTreap}{Treap}}. 
+
+\begin{DoxyParagraph}{Complexity}
+average\+: $ O(n) $ 
+\end{DoxyParagraph}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classTreap_abf0393773f8c3719ff2fa4a18d790e58}\label{classTreap_abf0393773f8c3719ff2fa4a18d790e58}} 
+\index{Treap@{Treap}!begin@{begin}}
+\index{begin@{begin}!Treap@{Treap}}
+\subsubsection{\texorpdfstring{begin()}{begin()}}
+{\footnotesize\ttfamily template$<$typename Key, typename Val, typename Cmp = std\+::less$<$\+Key$>$$>$ \\
+\mbox{\hyperlink{classTreap_ae938a96e23626bb9823f4115b0ab68b4}{iterator}} \mbox{\hyperlink{classTreap}{Treap}}$<$ Key, Val, Cmp $>$\+::begin (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Iterator referring to the first element in the \mbox{\hyperlink{classTreap}{Treap}}. 
+
+If the treap is empty, the returned iterator value will be equal to \mbox{\hyperlink{classTreap_a712c0ef1b7e8f814663a74cc11360580}{end()}} and should not be dereferenced. \begin{DoxyReturn}{Returns}
+Iterator referring to the first element in the \mbox{\hyperlink{classTreap}{Treap}}. 
+\end{DoxyReturn}
+\begin{DoxyParagraph}{Complexity}
+constant 
+\end{DoxyParagraph}
+\mbox{\Hypertarget{classTreap_a9a65782cf4cdf6d3bb210a484fc3f937}\label{classTreap_a9a65782cf4cdf6d3bb210a484fc3f937}} 
+\index{Treap@{Treap}!clear@{clear}}
+\index{clear@{clear}!Treap@{Treap}}
+\subsubsection{\texorpdfstring{clear()}{clear()}}
+{\footnotesize\ttfamily template$<$typename Key, typename Val, typename Cmp = std\+::less$<$\+Key$>$$>$ \\
+void \mbox{\hyperlink{classTreap}{Treap}}$<$ Key, Val, Cmp $>$\+::clear (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Deletes all the Items in the \mbox{\hyperlink{classTreap}{Treap}}. 
+
+\begin{DoxyParagraph}{Complexity}
+average\+: $ O(n) $ 
+\end{DoxyParagraph}
+\mbox{\Hypertarget{classTreap_a9a8e0b3edda6e6c12e675e52ceb10035}\label{classTreap_a9a8e0b3edda6e6c12e675e52ceb10035}} 
+\index{Treap@{Treap}!empty@{empty}}
+\index{empty@{empty}!Treap@{Treap}}
+\subsubsection{\texorpdfstring{empty()}{empty()}}
+{\footnotesize\ttfamily template$<$typename Key, typename Val, typename Cmp = std\+::less$<$\+Key$>$$>$ \\
+bool \mbox{\hyperlink{classTreap}{Treap}}$<$ Key, Val, Cmp $>$\+::empty (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Test whether the \mbox{\hyperlink{classTreap}{Treap}} is empty. 
+
+\begin{DoxyReturn}{Returns}
+true if the \mbox{\hyperlink{classTreap}{Treap}} is empty, false otherwise. 
+\end{DoxyReturn}
+\begin{DoxyParagraph}{Complexity}
+constant 
+\end{DoxyParagraph}
+\mbox{\Hypertarget{classTreap_a712c0ef1b7e8f814663a74cc11360580}\label{classTreap_a712c0ef1b7e8f814663a74cc11360580}} 
+\index{Treap@{Treap}!end@{end}}
+\index{end@{end}!Treap@{Treap}}
+\subsubsection{\texorpdfstring{end()}{end()}}
+{\footnotesize\ttfamily template$<$typename Key, typename Val, typename Cmp = std\+::less$<$\+Key$>$$>$ \\
+\mbox{\hyperlink{classTreap_ae938a96e23626bb9823f4115b0ab68b4}{iterator}} \mbox{\hyperlink{classTreap}{Treap}}$<$ Key, Val, Cmp $>$\+::end (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Iterator referring to the past-\/the-\/end element in the \mbox{\hyperlink{classTreap}{Treap}}. 
+
+The past-\/the-\/end element is the theoretical element that would follow the last element and thus shall not be dereferenced. \begin{DoxyReturn}{Returns}
+Iterator referring to the past-\/the-\/end element in the \mbox{\hyperlink{classTreap}{Treap}}. 
+\end{DoxyReturn}
+\begin{DoxyParagraph}{Complexity}
+constant 
+\end{DoxyParagraph}
+\mbox{\Hypertarget{classTreap_a3f259a359ddb98039f32d88853e0e987}\label{classTreap_a3f259a359ddb98039f32d88853e0e987}} 
+\index{Treap@{Treap}!erase@{erase}}
+\index{erase@{erase}!Treap@{Treap}}
+\subsubsection{\texorpdfstring{erase()}{erase()}}
+{\footnotesize\ttfamily template$<$typename Key, typename Val, typename Cmp = std\+::less$<$\+Key$>$$>$ \\
+bool \mbox{\hyperlink{classTreap}{Treap}}$<$ Key, Val, Cmp $>$\+::erase (\begin{DoxyParamCaption}\item[{const Key \&}]{t\+\_\+k }\end{DoxyParamCaption})}
+
+
+
+Deletes an Item from the \mbox{\hyperlink{classTreap}{Treap}}. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em t\+\_\+k} & Key of the Item to be deleted. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+True if there was an Item that was deleted, false otherwise. 
+\end{DoxyReturn}
+\begin{DoxyParagraph}{Complexity}
+average\+: $ O(\log n) $, worst case\+: $ O(n) $ 
+\end{DoxyParagraph}
+\mbox{\Hypertarget{classTreap_a982f1b1df8778e196190996080c219b0}\label{classTreap_a982f1b1df8778e196190996080c219b0}} 
+\index{Treap@{Treap}!insert@{insert}}
+\index{insert@{insert}!Treap@{Treap}}
+\subsubsection{\texorpdfstring{insert()}{insert()}}
+{\footnotesize\ttfamily template$<$typename Key, typename Val, typename Cmp = std\+::less$<$\+Key$>$$>$ \\
+const \mbox{\hyperlink{classTreap_a9c412706b67b278f58833ef254985c06}{Item}}$\ast$ \mbox{\hyperlink{classTreap}{Treap}}$<$ Key, Val, Cmp $>$\+::insert (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{classTreap_a9c412706b67b278f58833ef254985c06}{Item}} \&}]{t\+\_\+i }\end{DoxyParamCaption})}
+
+
+
+Inserts or updates an Item in the \mbox{\hyperlink{classTreap}{Treap}}. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em t\+\_\+i} & Item to be inserted into the \mbox{\hyperlink{classTreap}{Treap}}. If the \mbox{\hyperlink{classTreap}{Treap}} already contains an Item with the same key, its value will be updated with the value from t\+\_\+i. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Pointer to the newly inserted Item or to an already existing Item that has been updated. 
+\end{DoxyReturn}
+\begin{DoxyParagraph}{Complexity}
+average\+: $ O(\log n) $, worst case\+: $ O(n) $ 
+\end{DoxyParagraph}
+\mbox{\Hypertarget{classTreap_abff4c03edcbe1cd385827d9acfe70a2a}\label{classTreap_abff4c03edcbe1cd385827d9acfe70a2a}} 
+\index{Treap@{Treap}!max@{max}}
+\index{max@{max}!Treap@{Treap}}
+\subsubsection{\texorpdfstring{max()}{max()}}
+{\footnotesize\ttfamily template$<$typename Key, typename Val, typename Cmp = std\+::less$<$\+Key$>$$>$ \\
+const \mbox{\hyperlink{classTreap_a9c412706b67b278f58833ef254985c06}{Item}}$\ast$ \mbox{\hyperlink{classTreap}{Treap}}$<$ Key, Val, Cmp $>$\+::max (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Get maximal Item. 
+
+\begin{DoxyReturn}{Returns}
+Pointer to the Item in the \mbox{\hyperlink{classTreap}{Treap}} with the maximal key value. 
+\end{DoxyReturn}
+\begin{DoxyParagraph}{Complexity}
+average\+: $ O(\log n) $, worst case\+: $ O(n) $ 
+\end{DoxyParagraph}
+\mbox{\Hypertarget{classTreap_aca3502482a1ce6638e0725fb22ef9888}\label{classTreap_aca3502482a1ce6638e0725fb22ef9888}} 
+\index{Treap@{Treap}!min@{min}}
+\index{min@{min}!Treap@{Treap}}
+\subsubsection{\texorpdfstring{min()}{min()}}
+{\footnotesize\ttfamily template$<$typename Key, typename Val, typename Cmp = std\+::less$<$\+Key$>$$>$ \\
+const \mbox{\hyperlink{classTreap_a9c412706b67b278f58833ef254985c06}{Item}}$\ast$ \mbox{\hyperlink{classTreap}{Treap}}$<$ Key, Val, Cmp $>$\+::min (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Get minimal Item. 
+
+\begin{DoxyReturn}{Returns}
+Pointer to the Item in the \mbox{\hyperlink{classTreap}{Treap}} with the minimal key value. 
+\end{DoxyReturn}
+\begin{DoxyParagraph}{Complexity}
+average\+: $ O(\log n) $, worst case\+: $ O(n) $ 
+\end{DoxyParagraph}
+\mbox{\Hypertarget{classTreap_a440124287099674deb62e10e20da9c47}\label{classTreap_a440124287099674deb62e10e20da9c47}} 
+\index{Treap@{Treap}!operator\mbox{[}\mbox{]}@{operator[]}}
+\index{operator\mbox{[}\mbox{]}@{operator[]}!Treap@{Treap}}
+\subsubsection{\texorpdfstring{operator[]()}{operator[]()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily template$<$typename Key, typename Val, typename Cmp = std\+::less$<$\+Key$>$$>$ \\
+\mbox{\hyperlink{classTreap_1_1TreapProxy}{Treap\+Proxy}} \mbox{\hyperlink{classTreap}{Treap}}$<$ Key, Val, Cmp $>$\+::operator\mbox{[}$\,$\mbox{]} (\begin{DoxyParamCaption}\item[{const Key \&}]{t\+\_\+k }\end{DoxyParamCaption})}
+
+
+
+This operator can be used both as a getter and setter. 
+
+The appropriate operation is performed by the \mbox{\hyperlink{classTreap_1_1TreapProxy}{Treap\+Proxy}} class. 
+\begin{DoxyParams}{Parameters}
+{\em t\+\_\+k} & Key to be searched for. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Proxy class that implements the \textquotesingle{}get\textquotesingle{} and \textquotesingle{}set\textquotesingle{} operations by overloading the subscript and assignment operators, respectively. 
+\end{DoxyReturn}
+\begin{DoxySeeAlso}{See also}
+\mbox{\hyperlink{classTreap_1_1TreapProxy}{Treap\+Proxy}} 
+\end{DoxySeeAlso}
+\begin{DoxyParagraph}{Complexity}
+average\+: $ O(\log n) $, worst case\+: $ O(n) $ 
+\end{DoxyParagraph}
+\mbox{\Hypertarget{classTreap_a1806740ae0f8967f40ea1aae0ce23a96}\label{classTreap_a1806740ae0f8967f40ea1aae0ce23a96}} 
+\index{Treap@{Treap}!operator\mbox{[}\mbox{]}@{operator[]}}
+\index{operator\mbox{[}\mbox{]}@{operator[]}!Treap@{Treap}}
+\subsubsection{\texorpdfstring{operator[]()}{operator[]()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily template$<$typename Key, typename Val, typename Cmp = std\+::less$<$\+Key$>$$>$ \\
+const \mbox{\hyperlink{classTreap_a9c412706b67b278f58833ef254985c06}{Item}}$\ast$ \mbox{\hyperlink{classTreap}{Treap}}$<$ Key, Val, Cmp $>$\+::operator\mbox{[}$\,$\mbox{]} (\begin{DoxyParamCaption}\item[{Key}]{t\+\_\+k }\end{DoxyParamCaption}) const}
+
+
+
+A getter for the \mbox{\hyperlink{classTreap}{Treap}}. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em t\+\_\+k} & Key to be searched for. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Pointer to an Item with the corresponding key, nullptr if there was no such Item. 
+\end{DoxyReturn}
+\begin{DoxySeeAlso}{See also}
+\mbox{\hyperlink{classTreap_a6785715273eb84ba405f8e65629c380b}{search()}} 
+\end{DoxySeeAlso}
+\begin{DoxyParagraph}{Complexity}
+average\+: $ O(\log n) $, worst case\+: $ O(n) $ 
+\end{DoxyParagraph}
+\mbox{\Hypertarget{classTreap_a6785715273eb84ba405f8e65629c380b}\label{classTreap_a6785715273eb84ba405f8e65629c380b}} 
+\index{Treap@{Treap}!search@{search}}
+\index{search@{search}!Treap@{Treap}}
+\subsubsection{\texorpdfstring{search()}{search()}}
+{\footnotesize\ttfamily template$<$typename Key, typename Val, typename Cmp = std\+::less$<$\+Key$>$$>$ \\
+const \mbox{\hyperlink{classTreap_a9c412706b67b278f58833ef254985c06}{Item}}$\ast$ \mbox{\hyperlink{classTreap}{Treap}}$<$ Key, Val, Cmp $>$\+::search (\begin{DoxyParamCaption}\item[{const Key \&}]{t\+\_\+k }\end{DoxyParamCaption}) const}
+
+
+
+Search for an Item in the \mbox{\hyperlink{classTreap}{Treap}}. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em t\+\_\+k} & Key to be searched for. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Pointer to an Item with the corresponding key, nullptr if there was no such Item. 
+\end{DoxyReturn}
+\begin{DoxyParagraph}{Complexity}
+average\+: $ O(\log n) $, worst case\+: $ O(n) $ 
+\end{DoxyParagraph}
+\mbox{\Hypertarget{classTreap_ae1589d9ae3bc35d075bf65d0712d2c25}\label{classTreap_ae1589d9ae3bc35d075bf65d0712d2c25}} 
+\index{Treap@{Treap}!size@{size}}
+\index{size@{size}!Treap@{Treap}}
+\subsubsection{\texorpdfstring{size()}{size()}}
+{\footnotesize\ttfamily template$<$typename Key, typename Val, typename Cmp = std\+::less$<$\+Key$>$$>$ \\
+unsigned \mbox{\hyperlink{classTreap}{Treap}}$<$ Key, Val, Cmp $>$\+::size (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Get the number of Items in the \mbox{\hyperlink{classTreap}{Treap}}. 
+
+\begin{DoxyReturn}{Returns}
+The number of Items in the \mbox{\hyperlink{classTreap}{Treap}}. 
+\end{DoxyReturn}
+\begin{DoxyParagraph}{Complexity}
+constant 
+\end{DoxyParagraph}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+/home/marek/projects/treap/incluce/Treap.\+hpp\end{DoxyCompactItemize}

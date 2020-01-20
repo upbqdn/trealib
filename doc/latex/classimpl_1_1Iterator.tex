@@ -1,0 +1,199 @@
+\hypertarget{classimpl_1_1Iterator}{}\section{impl\+:\+:Iterator$<$ Item, Treap $>$ Class Template Reference}
+\label{classimpl_1_1Iterator}\index{impl\+::\+Iterator$<$ Item, Treap $>$@{impl\+::\+Iterator$<$ Item, Treap $>$}}
+
+
+\mbox{\hyperlink{classimpl_1_1Iterator}{Iterator}} for the \mbox{\hyperlink{classTreap}{Treap}} class.  
+
+
+
+
+{\ttfamily \#include $<$Iterator.\+hpp$>$}
+
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+const Item \& \mbox{\hyperlink{classimpl_1_1Iterator_a3ad6c2270c65dd559ecf8ca69d5ee409}{operator$\ast$}} () const
+\begin{DoxyCompactList}\small\item\em Dereference operator. \end{DoxyCompactList}\item 
+const Item $\ast$ \mbox{\hyperlink{classimpl_1_1Iterator_a20c4ccfb81e4d403782173e5cef8d9bc}{operator-\/$>$}} () const
+\begin{DoxyCompactList}\small\item\em Dereference operator. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classimpl_1_1Iterator}{Iterator}}$<$ Item, \mbox{\hyperlink{classTreap}{Treap}} $>$ \& \mbox{\hyperlink{classimpl_1_1Iterator_a045254f307e77b00b31ba59527da53c4}{operator++}} ()
+\begin{DoxyCompactList}\small\item\em Pre-\/increment. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classimpl_1_1Iterator}{Iterator}}$<$ Item, \mbox{\hyperlink{classTreap}{Treap}} $>$ \mbox{\hyperlink{classimpl_1_1Iterator_a11bb7899d5fbc7b1b4d11d11978db5e5}{operator++}} (int)
+\begin{DoxyCompactList}\small\item\em Post-\/increment. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classimpl_1_1Iterator}{Iterator}}$<$ Item, \mbox{\hyperlink{classTreap}{Treap}} $>$ \& \mbox{\hyperlink{classimpl_1_1Iterator_a16913112776b60627735f9bf7892e828}{operator-\/-\/}} ()
+\begin{DoxyCompactList}\small\item\em Pre-\/decrement. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classimpl_1_1Iterator}{Iterator}}$<$ Item, \mbox{\hyperlink{classTreap}{Treap}} $>$ \mbox{\hyperlink{classimpl_1_1Iterator_a30f4df311e0f0240ec6a6eac8f6a2143}{operator-\/-\/}} (int)
+\begin{DoxyCompactList}\small\item\em Post-\/decrement. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classimpl_1_1Iterator_a55d410fc06d4f338d968b24cf0e4cc23}{operator==}} (const \mbox{\hyperlink{classimpl_1_1Iterator}{Iterator}}$<$ Item, \mbox{\hyperlink{classTreap}{Treap}} $>$ \&rhs)
+\begin{DoxyCompactList}\small\item\em Compare two Iterators for equality. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classimpl_1_1Iterator_ad1b10e1a5509c5b18f57e090e7657335}{operator!=}} (const \mbox{\hyperlink{classimpl_1_1Iterator}{Iterator}}$<$ Item, \mbox{\hyperlink{classTreap}{Treap}} $>$ \&rhs)
+\begin{DoxyCompactList}\small\item\em Compare two Iterators for inequality. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+\subsubsection*{template$<$typename Item, typename Treap$>$\newline
+class impl\+::\+Iterator$<$ Item, Treap $>$}
+
+\mbox{\hyperlink{classimpl_1_1Iterator}{Iterator}} for the \mbox{\hyperlink{classTreap}{Treap}} class. 
+
+
+\begin{DoxyTemplParams}{Template Parameters}
+{\em Item} & Type of objects that the \mbox{\hyperlink{classTreap}{Treap}} stores. \\
+\hline
+{\em \mbox{\hyperlink{classTreap}{Treap}}} & Type of the \mbox{\hyperlink{classTreap}{Treap}} that the \mbox{\hyperlink{classimpl_1_1Iterator}{Iterator}} is bound to. \\
+\hline
+\end{DoxyTemplParams}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classimpl_1_1Iterator_ad1b10e1a5509c5b18f57e090e7657335}\label{classimpl_1_1Iterator_ad1b10e1a5509c5b18f57e090e7657335}} 
+\index{impl\+::\+Iterator@{impl\+::\+Iterator}!operator"!=@{operator"!=}}
+\index{operator"!=@{operator"!=}!impl\+::\+Iterator@{impl\+::\+Iterator}}
+\subsubsection{\texorpdfstring{operator"!=()}{operator!=()}}
+{\footnotesize\ttfamily template$<$typename Item, typename Treap$>$ \\
+bool \mbox{\hyperlink{classimpl_1_1Iterator}{impl\+::\+Iterator}}$<$ Item, \mbox{\hyperlink{classTreap}{Treap}} $>$\+::operator!= (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{classimpl_1_1Iterator}{Iterator}}$<$ Item, \mbox{\hyperlink{classTreap}{Treap}} $>$ \&}]{rhs }\end{DoxyParamCaption})}
+
+
+
+Compare two Iterators for inequality. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em rhs} & Second \mbox{\hyperlink{classimpl_1_1Iterator}{Iterator}} for the comparison. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+true if the Iterators point to Items with different value of the key, false otherwise 
+\end{DoxyReturn}
+\begin{DoxyParagraph}{Complexity}
+constant 
+\end{DoxyParagraph}
+\mbox{\Hypertarget{classimpl_1_1Iterator_a3ad6c2270c65dd559ecf8ca69d5ee409}\label{classimpl_1_1Iterator_a3ad6c2270c65dd559ecf8ca69d5ee409}} 
+\index{impl\+::\+Iterator@{impl\+::\+Iterator}!operator$\ast$@{operator$\ast$}}
+\index{operator$\ast$@{operator$\ast$}!impl\+::\+Iterator@{impl\+::\+Iterator}}
+\subsubsection{\texorpdfstring{operator$\ast$()}{operator*()}}
+{\footnotesize\ttfamily template$<$typename Item, typename Treap$>$ \\
+const Item\& \mbox{\hyperlink{classimpl_1_1Iterator}{impl\+::\+Iterator}}$<$ Item, \mbox{\hyperlink{classTreap}{Treap}} $>$\+::operator$\ast$ (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Dereference operator. 
+
+\begin{DoxyReturn}{Returns}
+Reference to an Item that the \mbox{\hyperlink{classimpl_1_1Iterator}{Iterator}} currently points to. 
+\end{DoxyReturn}
+\begin{DoxyParagraph}{Complexity}
+constant 
+\end{DoxyParagraph}
+\mbox{\Hypertarget{classimpl_1_1Iterator_a045254f307e77b00b31ba59527da53c4}\label{classimpl_1_1Iterator_a045254f307e77b00b31ba59527da53c4}} 
+\index{impl\+::\+Iterator@{impl\+::\+Iterator}!operator++@{operator++}}
+\index{operator++@{operator++}!impl\+::\+Iterator@{impl\+::\+Iterator}}
+\subsubsection{\texorpdfstring{operator++()}{operator++()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily template$<$typename Item, typename Treap$>$ \\
+\mbox{\hyperlink{classimpl_1_1Iterator}{Iterator}}$<$Item, \mbox{\hyperlink{classTreap}{Treap}}$>$\& \mbox{\hyperlink{classimpl_1_1Iterator}{impl\+::\+Iterator}}$<$ Item, \mbox{\hyperlink{classTreap}{Treap}} $>$\+::operator++ (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Pre-\/increment. 
+
+Moves the inner pointer of the \mbox{\hyperlink{classimpl_1_1Iterator}{Iterator}} to the following Item in the \mbox{\hyperlink{classTreap}{Treap}}. \begin{DoxyReturn}{Returns}
+Reference to the incremented \mbox{\hyperlink{classimpl_1_1Iterator}{Iterator}}. 
+\end{DoxyReturn}
+\begin{DoxyParagraph}{Complexity}
+average\+: $ O(\log n) $, worst case\+: $ O(n) $ 
+\end{DoxyParagraph}
+\mbox{\Hypertarget{classimpl_1_1Iterator_a11bb7899d5fbc7b1b4d11d11978db5e5}\label{classimpl_1_1Iterator_a11bb7899d5fbc7b1b4d11d11978db5e5}} 
+\index{impl\+::\+Iterator@{impl\+::\+Iterator}!operator++@{operator++}}
+\index{operator++@{operator++}!impl\+::\+Iterator@{impl\+::\+Iterator}}
+\subsubsection{\texorpdfstring{operator++()}{operator++()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily template$<$typename Item, typename Treap$>$ \\
+\mbox{\hyperlink{classimpl_1_1Iterator}{Iterator}}$<$Item, \mbox{\hyperlink{classTreap}{Treap}}$>$ \mbox{\hyperlink{classimpl_1_1Iterator}{impl\+::\+Iterator}}$<$ Item, \mbox{\hyperlink{classTreap}{Treap}} $>$\+::operator++ (\begin{DoxyParamCaption}\item[{int}]{ }\end{DoxyParamCaption})}
+
+
+
+Post-\/increment. 
+
+Moves the inner pointer of the \mbox{\hyperlink{classimpl_1_1Iterator}{Iterator}} to the following Item in the \mbox{\hyperlink{classTreap}{Treap}}. \begin{DoxyReturn}{Returns}
+Copy of the original \mbox{\hyperlink{classimpl_1_1Iterator}{Iterator}} that hasn\textquotesingle{}t been incremented. 
+\end{DoxyReturn}
+\begin{DoxyParagraph}{Complexity}
+average\+: $ O(\log n) $, worst case\+: $ O(n) $ 
+\end{DoxyParagraph}
+\mbox{\Hypertarget{classimpl_1_1Iterator_a16913112776b60627735f9bf7892e828}\label{classimpl_1_1Iterator_a16913112776b60627735f9bf7892e828}} 
+\index{impl\+::\+Iterator@{impl\+::\+Iterator}!operator-\/-\/@{operator-\/-\/}}
+\index{operator-\/-\/@{operator-\/-\/}!impl\+::\+Iterator@{impl\+::\+Iterator}}
+\subsubsection{\texorpdfstring{operator-\/-\/()}{operator--()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily template$<$typename Item, typename Treap$>$ \\
+\mbox{\hyperlink{classimpl_1_1Iterator}{Iterator}}$<$Item, \mbox{\hyperlink{classTreap}{Treap}}$>$\& \mbox{\hyperlink{classimpl_1_1Iterator}{impl\+::\+Iterator}}$<$ Item, \mbox{\hyperlink{classTreap}{Treap}} $>$\+::operator-\/-\/ (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Pre-\/decrement. 
+
+Moves the inner pointer of the \mbox{\hyperlink{classimpl_1_1Iterator}{Iterator}} to the previous Item in the \mbox{\hyperlink{classTreap}{Treap}}. \begin{DoxyReturn}{Returns}
+Reference to the decremented \mbox{\hyperlink{classimpl_1_1Iterator}{Iterator}}. 
+\end{DoxyReturn}
+\begin{DoxyParagraph}{Complexity}
+average\+: $ O(\log n) $, worst case\+: $ O(n) $ 
+\end{DoxyParagraph}
+\mbox{\Hypertarget{classimpl_1_1Iterator_a30f4df311e0f0240ec6a6eac8f6a2143}\label{classimpl_1_1Iterator_a30f4df311e0f0240ec6a6eac8f6a2143}} 
+\index{impl\+::\+Iterator@{impl\+::\+Iterator}!operator-\/-\/@{operator-\/-\/}}
+\index{operator-\/-\/@{operator-\/-\/}!impl\+::\+Iterator@{impl\+::\+Iterator}}
+\subsubsection{\texorpdfstring{operator-\/-\/()}{operator--()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily template$<$typename Item, typename Treap$>$ \\
+\mbox{\hyperlink{classimpl_1_1Iterator}{Iterator}}$<$Item, \mbox{\hyperlink{classTreap}{Treap}}$>$ \mbox{\hyperlink{classimpl_1_1Iterator}{impl\+::\+Iterator}}$<$ Item, \mbox{\hyperlink{classTreap}{Treap}} $>$\+::operator-\/-\/ (\begin{DoxyParamCaption}\item[{int}]{ }\end{DoxyParamCaption})}
+
+
+
+Post-\/decrement. 
+
+Moves the inner pointer of the \mbox{\hyperlink{classimpl_1_1Iterator}{Iterator}} to the previous Item in the \mbox{\hyperlink{classTreap}{Treap}}. \begin{DoxyReturn}{Returns}
+Copy of the original \mbox{\hyperlink{classimpl_1_1Iterator}{Iterator}} that hasn\textquotesingle{}t been decremented. 
+\end{DoxyReturn}
+\begin{DoxyParagraph}{Complexity}
+average\+: $ O(\log n) $, worst case\+: $ O(n) $ 
+\end{DoxyParagraph}
+\mbox{\Hypertarget{classimpl_1_1Iterator_a20c4ccfb81e4d403782173e5cef8d9bc}\label{classimpl_1_1Iterator_a20c4ccfb81e4d403782173e5cef8d9bc}} 
+\index{impl\+::\+Iterator@{impl\+::\+Iterator}!operator-\/$>$@{operator-\/$>$}}
+\index{operator-\/$>$@{operator-\/$>$}!impl\+::\+Iterator@{impl\+::\+Iterator}}
+\subsubsection{\texorpdfstring{operator-\/$>$()}{operator->()}}
+{\footnotesize\ttfamily template$<$typename Item, typename Treap$>$ \\
+const Item$\ast$ \mbox{\hyperlink{classimpl_1_1Iterator}{impl\+::\+Iterator}}$<$ Item, \mbox{\hyperlink{classTreap}{Treap}} $>$\+::operator-\/$>$ (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Dereference operator. 
+
+\begin{DoxyReturn}{Returns}
+Pointer to an Item that the \mbox{\hyperlink{classimpl_1_1Iterator}{Iterator}} currently points to. 
+\end{DoxyReturn}
+\begin{DoxyParagraph}{Complexity}
+constant 
+\end{DoxyParagraph}
+\mbox{\Hypertarget{classimpl_1_1Iterator_a55d410fc06d4f338d968b24cf0e4cc23}\label{classimpl_1_1Iterator_a55d410fc06d4f338d968b24cf0e4cc23}} 
+\index{impl\+::\+Iterator@{impl\+::\+Iterator}!operator==@{operator==}}
+\index{operator==@{operator==}!impl\+::\+Iterator@{impl\+::\+Iterator}}
+\subsubsection{\texorpdfstring{operator==()}{operator==()}}
+{\footnotesize\ttfamily template$<$typename Item, typename Treap$>$ \\
+bool \mbox{\hyperlink{classimpl_1_1Iterator}{impl\+::\+Iterator}}$<$ Item, \mbox{\hyperlink{classTreap}{Treap}} $>$\+::operator== (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{classimpl_1_1Iterator}{Iterator}}$<$ Item, \mbox{\hyperlink{classTreap}{Treap}} $>$ \&}]{rhs }\end{DoxyParamCaption})}
+
+
+
+Compare two Iterators for equality. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em rhs} & Second \mbox{\hyperlink{classimpl_1_1Iterator}{Iterator}} for the comparison. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+true if both Iterators point to an Item with the same value of the key, false otherwise 
+\end{DoxyReturn}
+\begin{DoxyParagraph}{Complexity}
+constant 
+\end{DoxyParagraph}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+/home/marek/projects/treap/lib/Iterator.\+hpp\end{DoxyCompactItemize}
