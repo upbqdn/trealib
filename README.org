@@ -9,11 +9,11 @@ effective way than a standard BST.
 You can compile the source code and run the examples in the following way:
 
 #+begin_src sh
-mkdir build
-cd build
-cmake ..
-make
-./treap
+  mkdir build
+  cd build
+  cmake ..
+  make
+  ./treap
 #+end_src
 
 You will need cmake version 3.9 (if you have an older one, just edit the first
@@ -36,4 +36,4 @@ probability, the height of the treap is proportional to the logarithm of the
 number of its nodes n and therefore; the standard search, insert and delete
 operations have logarithmic time complexity with high probability as well.
 
-Further discussion can be found in this [[file:doc/latex/refman.pdf][pdf]].
+Further discussion can be found in this [[file:report/report.pdf][pdf]].
