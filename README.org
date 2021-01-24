@@ -1,17 +1,25 @@
-You can compile the source code and run the examples in the following way:
+#+TITLE: Trealib
 
-cd cmake-build-debug
-cmake ..
-make
-./treap
-
-You will need cmake version 3.9 (if you have an older one, just edit the first
-row of the CMakeLists.txt file) and C++ 11.
-
+** Introduction
 A treap is a data structure that has a form of a self-balanced BST (Binary
 Search Tree) and therefore it is suitable for storing ordered data in a more
 effective way than a standard BST.
 
+** Install
+You can compile the source code and run the examples in the following way:
+
+#+begin_src sh
+mkdir build
+cd build
+cmake ..
+make
+./treap
+#+end_src
+
+You will need cmake version 3.9 (if you have an older one, just edit the first
+row of the CMakeLists.txt file) and C++ 11.
+
+** Description
 Every node contains a priority number (randomly generated), key (must be unique)
 and optionally a value that the key represents. Nodes in a treap follow the
 heap-ordering property considering the priority number of the node, that is: the
@@ -27,3 +35,5 @@ The fact that the priorities are generated randomly ensures that with high
 probability the height of the treap is proportional to the logarithm of the
 number of its nodes n and therefore; the standard search, insert and delete
 operations have logarithmic time complexity with high probability as well.
+
+Further discussion can be found in this [[file:doc/latex/refman.pdf][pdf]].
